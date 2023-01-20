@@ -9,17 +9,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 You are going to use Peergrade to submit your assignments and review others. Join the class peergrade by going on www.peergrade.io/join and type in the class code **[class code here]**. **Note:** The submission period is now open! Please, make sure each member of your group has joined peergrade.
 
-**N.B.** Make sure you read the **[assignment guidelines](https://github.com/suneman/socialdata2022/wiki/Assignment-1-and-2)**
-
-**Assignment 1:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment1.ipynb 
-
-
-**Assignment 2:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment2.ipynb (I will send you a secret id for the contributions later today. See the Assignment for more info.)
-
-
-**Project Assignment B:**
-* **[Project Assignment B evaluations]()** are out!
-
 -->
 ## Lectures
 
@@ -29,5 +18,5 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
     * Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html). Just work through the examples in your own Jupyter Notebook.
 
-* **[Week 1: Introduction.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. You can also see the file [here on github](https://github.com/suneman/socialdata2022/blob/main/lectures/Week1.ipynb), but the videos won't display properly.
+* **[Week 1: Introduction.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. 
 
