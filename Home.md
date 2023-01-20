@@ -25,9 +25,9 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
 * **[Before week 1: Info.](https://github.com/suneman/socialdata2023/blob/main/lectures/How_To_Take_This_Class.ipynb)** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
 
-* **[Before week 1: Python BootCamp.]()** Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. You will learn about installing python, about `Jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
+* **[Before week 1: Python BootCamp.](https://github.com/suneman/socialdata2023/blob/main/lectures/PythonBootcamp.ipynb)** Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. You will learn about installing python, about `Jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
 
     * Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html). Just work through the examples in your own Jupyter Notebook.
 
-* **[Week 1: Introduction.]()** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. You can also see the file [here on github](https://github.com/suneman/socialdata2022/blob/main/lectures/Week1.ipynb), but the videos won't display properly.
+* **[Week 1: Introduction.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. You can also see the file [here on github](https://github.com/suneman/socialdata2022/blob/main/lectures/Week1.ipynb), but the videos won't display properly.
 
