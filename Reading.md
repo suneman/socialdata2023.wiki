@@ -10,6 +10,6 @@ If you'd like to read ahead, we will be drawing from the following two books.
 
 **Week 4 Reading II**. There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it [here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf) if you'd like, otherwise it should be safe to skip:
 
-** Week 5 Reading** Data Analysis with Open Source Tools Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
+**Week 5 Reading** Data Analysis with Open Source Tools Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
 
-** Week 8 Reading**. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf) by Edward Segel and Jeffrey Heer.
+**Week 8 Reading**. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf) by Edward Segel and Jeffrey Heer.
