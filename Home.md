@@ -29,4 +29,8 @@ You are going to use Peergrade to submit your assignments and review others. Joi
     
     * Reading: No reading this week. Just fun with coding.
 
+* **[Week 3: Plotting single variable data.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week3.ipynb)** This week we go deeper with the dataviz lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable. Finally, we'll have some fun plotting data on a map.
+
+    * Reading: Data Analysis with Open Source Tools Chapter 2. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
+
 
