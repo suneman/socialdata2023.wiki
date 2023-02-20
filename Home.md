@@ -33,4 +33,10 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
     * Reading: Data Analysis with Open Source Tools Chapter 2. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
 
+* **[Week 4: Heatmaps and data errors](https://github.com/suneman/socialdata2023/blob/main/lectures/Week4.ipynb)**. GeoSpatial data is a very important category, so this week we dig deeper with options for visualizing that data-type. Including strategies for making little movies. We also have a small exercise to talk about errors in the data, which draws on some of the work we've done in previous weeks. I hope you enjoy todays relatively light load. 
+
+    * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
+    * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip: 
+
+
 
