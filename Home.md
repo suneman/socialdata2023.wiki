@@ -4,12 +4,12 @@ Welcome to the wiki for the course [_Social data analysis and visualization_ (02
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
 
-<!--
 ## Assignments
 
-You are going to use Peergrade to submit your assignments and review others. Join the class peergrade by going on www.peergrade.io/join and type in the class code **[class code here]**. **Note:** The submission period is now open! Please, make sure each member of your group has joined peergrade.
+You are going to use Peergrade to submit your assignments and review others. You can see how to sign up on our class slack. 
 
--->
+* **[Assignment 1](https://github.com/suneman/socialdata2023/blob/main/Assignments/assignment1.ipynb)**
+
 ## Lectures
 
 * **[Before week 1: Info.](https://github.com/suneman/socialdata2023/blob/main/lectures/How_To_Take_This_Class.ipynb)** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
