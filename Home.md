@@ -38,5 +38,9 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
     * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
     * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip: 
 
+* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week5.ipynb)** This lecture features a deep exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
+
+    * Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
+
 
 
