@@ -42,5 +42,8 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
 
     * Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
 
+* **[Week 6: Interactive plotting.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week6.ipynb)** This main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
+
+   * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
 
 
