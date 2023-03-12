@@ -38,12 +38,16 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
     * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
     * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip: 
 
-* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week5.ipynb)** This lecture features a deep exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
+* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week5.ipynb)**. This lecture features a deep exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
 
     * Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
 
-* **[Week 6: Interactive plotting.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week6.ipynb)** This main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
+* **[Week 6: Interactive plotting.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week6.ipynb)**. This main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
 
    * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
+
+* **[Week 7: Setting up a website for dataviz.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week7.ipynb)**. For the final project you'll need a website to display your visualizations. This year I've decided to help you get started on that by making the website creation part of the course.
+
+  * Reading: There's actually a fair amount of documentation to wrap your brains around, but it's spread out across [the instructions inside the lecture itself](https://github.com/suneman/socialdata2023/blob/main/lectures/Week7.ipynb). So my recommendation is to just get started on the website creation.
 
 
