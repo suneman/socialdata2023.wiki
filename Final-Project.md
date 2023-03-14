@@ -54,7 +54,7 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 
 The deliverables for the Final project are
 
-**A website with your visualizations an accompanying text**. I recommend you structure it as a kind of narrative data story (cf. the Segel paper we read during Lecture 7 and 8). The website should tell the story about the data that you're interested in getting across. In the simplest, most minimalist case, the website can be a very nice Jupyter Notebook hosted on nbviewer.
+**A website with your visualizations an accompanying text**. I recommend you structure it as a kind of narrative data story (cf. the Segel paper). The website should tell the story about the data that you're interested in getting across. In the simplest, most minimalist case, the website can be a very nice Jupyter Notebook hosted on nbviewer.
 
   * It should contain visualizations to let the reader explore the data that you're interested in getting across. It is a plus if some of them are interactive.
 
