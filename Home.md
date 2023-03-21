@@ -8,7 +8,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 You should use [Peergrade](https://app.peergrade.io/courses) to submit your assignments and review others. You can see how to sign up on our class Slack-channel. 
 
-* Get **[Assignment 1 here](https://github.com/suneman/socialdata2023/blob/main/assignments/Assignment1.ipynb)**. For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2023/wiki/Course-Overview).
+* Get **[Assignment 1 here](https://github.com/suneman/socialdata2023/blob/main/assignments/Assignment1.ipynb)**. 
+* Get **[Assignment 2 here](https://github.com/suneman/socialdata2023/blob/main/assignments/Assignment2.ipynb)**. For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2023/wiki/Course-Overview).
 
 ## Lectures
 
